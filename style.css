@@ -1,0 +1,31 @@
+body{
+    background-color: rgb(243, 246, 200);
+}
+
+.logo{
+    font-size: 100%;
+    color:blue;
+}
+
+.main_title{    
+    font-size: 80px;
+    color:red;
+}
+
+.second_title{
+    font-size: 40px;
+    color:blue;
+}
+
+.text{
+    color:black;
+    border-style: solid; /* вид рамки */
+    border-width: 1px; /* толщина рамки */
+    
+    padding: 3px; /* расстояние от рамки до текста */
+    background: azure;
+  
+    border-radius: 10px;
+  
+    font-size: 30px;
+}
